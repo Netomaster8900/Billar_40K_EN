@@ -30,6 +30,7 @@ The controls in the spanish version are confusing, so I redesigned them:
 
 ### Indicators
 The interface has some indicators that indicate some things like the force of shot, the player who shoots, or the player who plays the striped/plain balls:
+
 <img width="906" height="542" alt="image" src="https://github.com/user-attachments/assets/f0434be5-d5f5-45bc-b330-8f3fc8f5cbf3" />
 In the Image, the bar in the red oval is the force indicator which goes from 0 to the maximum declared in the setting "maximum power" in centimeters per second
 And the indicator in the blue corner indicates the player who has to shoot and the player who plays the plain colored balls(when it marks in gray) or the striped balls(when the center stays black)
