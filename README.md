@@ -51,8 +51,8 @@ the fonts that the code uses now are more compatible, because it changed from "S
 
 
 # Aclarations
-the original spanish version it's also mine, i writed and publish by myself: [the original Billar_40K](github.com/Netomaster8900/Billar_40K)
+the original spanish version it's also mine, i writed and publish by myself: [the original Billar_40K](https://github.com/Netomaster8900/Billar_40K)
 
-and the mentioned AGW also is writed by me: [Advanced Graphics Wrapper](github.com/Netomaster8900/AGW)
+and the mentioned AGW also is writed by me: [Advanced Graphics Wrapper](https://github.com/Netomaster8900/AGW)
 
 #### © 2026 Netomaster8900
