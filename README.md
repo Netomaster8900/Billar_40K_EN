@@ -48,3 +48,11 @@ the comments are denser and more descriptive, but in the beginning, the project 
 
 ### Fix #3
 the fonts that the code uses now are more compatible, because it changed from "Segoe MDL2 Assets" to "Segoe UI", but the look of the text changes sightly, and now, in reality, the compatibility begins in Windows Vista
+
+
+# Aclarations
+the original spanish version it's also mine, i writed and publish by myself: [the original Billar_40K](github.com/Netomaster8900/Billar_40K)
+
+and the mentioned AGW also is writed by me: [Advanced Graphics Wrapper](github.com/Netomaster8900/AGW)
+
+#### © 2026 Netomaster8900
